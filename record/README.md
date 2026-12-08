@@ -1,6 +1,6 @@
 # Live track record
 
-Updated automatically. Last update: 2026-12-07 04:18 UTC.
+Updated automatically. Last update: 2026-12-08 08:15 UTC.
 
 Every forecast for a day uses only prices up to the end of the day before it.
 A forecast is written once and never edited. `made_at_utc` in `forecasts.csv` shows when.
@@ -11,10 +11,10 @@ The baseline is the price at the same hour the day before.
 
 | Zone | Days scored | Model miss | Baseline miss | Error reduced by | Days model won | Proven? |
 | --- | --- | --- | --- | --- | --- | --- |
-| SE1 | 60 | 0.2691 | 0.3180 | 15.4% | 32 of 60 | not proven |
-| SE2 | 60 | 0.2980 | 0.3506 | 15.0% | 31 of 60 | not proven |
-| SE3 | 60 | 0.5359 | 0.5795 | 7.5% | 32 of 60 | not proven |
-| SE4 | 60 | 0.6946 | 0.6989 | 0.6% | 29 of 60 | not proven |
+| SE1 | 61 | 0.2672 | 0.3146 | 15.1% | 32 of 61 | not proven |
+| SE2 | 61 | 0.2960 | 0.3465 | 14.6% | 31 of 61 | not proven |
+| SE3 | 61 | 0.5339 | 0.5780 | 7.6% | 33 of 61 | not proven |
+| SE4 | 61 | 0.6954 | 0.7001 | 0.7% | 30 of 61 | not proven |
 
 "Not proven" means the difference could still be luck. No verdict is given before 14 days are scored.
 
@@ -22,6 +22,10 @@ The baseline is the price at the same hour the day before.
 
 | Date | Zone | Model miss | Baseline miss | Winner |
 | --- | --- | --- | --- | --- |
+| 2026-12-08 | SE1 | 0.1573 | 0.1110 | baseline |
+| 2026-12-08 | SE2 | 0.1774 | 0.1050 | baseline |
+| 2026-12-08 | SE3 | 0.4172 | 0.4844 | model |
+| 2026-12-08 | SE4 | 0.7458 | 0.7718 | model |
 | 2026-12-07 | SE1 | 0.2074 | 0.0107 | baseline |
 | 2026-12-07 | SE2 | 0.2006 | 0.0053 | baseline |
 | 2026-12-07 | SE3 | 0.2211 | 0.3133 | model |
@@ -74,7 +78,3 @@ The baseline is the price at the same hour the day before.
 | 2026-11-23 | SE2 | 0.2114 | 0.0637 | baseline |
 | 2026-11-23 | SE3 | 0.3167 | 0.4713 | model |
 | 2026-11-23 | SE4 | 0.7959 | 0.8648 | model |
-| 2026-11-22 | SE1 | 0.1466 | 0.0689 | baseline |
-| 2026-11-22 | SE2 | 0.1673 | 0.0550 | baseline |
-| 2026-11-22 | SE3 | 0.2638 | 0.1802 | baseline |
-| 2026-11-22 | SE4 | 0.4957 | 0.4008 | baseline |
