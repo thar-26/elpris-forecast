@@ -1,6 +1,6 @@
 # Live track record
 
-Updated automatically. Last update: 2026-12-17 03:17 UTC.
+Updated automatically. Last update: 2026-12-18 02:24 UTC.
 
 Every forecast for a day uses only prices up to the end of the day before it.
 A forecast is written once and never edited. `made_at_utc` in `forecasts.csv` shows when.
@@ -11,10 +11,10 @@ The baseline is the price at the same hour the day before.
 
 | Zone | Days scored | Model miss | Baseline miss | Error reduced by | Days model won | Proven? |
 | --- | --- | --- | --- | --- | --- | --- |
-| SE1 | 66 | 0.3025 | 0.3575 | 15.4% | 36 of 66 | beats baseline |
-| SE2 | 66 | 0.3329 | 0.3902 | 14.7% | 35 of 66 | beats baseline |
-| SE3 | 66 | 0.5409 | 0.5947 | 9.1% | 38 of 66 | not proven |
-| SE4 | 66 | 0.6777 | 0.6927 | 2.2% | 34 of 66 | not proven |
+| SE1 | 67 | 0.3079 | 0.3677 | 16.3% | 37 of 67 | beats baseline |
+| SE2 | 67 | 0.3382 | 0.4007 | 15.6% | 36 of 67 | beats baseline |
+| SE3 | 67 | 0.5390 | 0.5940 | 9.3% | 39 of 67 | not proven |
+| SE4 | 67 | 0.6706 | 0.6863 | 2.3% | 35 of 67 | not proven |
 
 "Not proven" means the difference could still be luck. No verdict is given before 14 days are scored.
 
@@ -22,6 +22,10 @@ The baseline is the price at the same hour the day before.
 
 | Date | Zone | Model miss | Baseline miss | Winner |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | SE1 | 0.6633 | 1.0434 | model |
+| 2026-12-18 | SE2 | 0.6870 | 1.0959 | model |
+| 2026-12-18 | SE3 | 0.4156 | 0.5460 | model |
+| 2026-12-18 | SE4 | 0.2026 | 0.2656 | model |
 | 2026-12-17 | SE1 | 0.7823 | 0.8239 | model |
 | 2026-12-17 | SE2 | 0.8230 | 0.8490 | model |
 | 2026-12-17 | SE3 | 0.4189 | 0.5168 | model |
@@ -74,7 +78,3 @@ The baseline is the price at the same hour the day before.
 | 2026-11-29 | SE2 | 0.2283 | 0.3285 | model |
 | 2026-11-29 | SE3 | 0.1980 | 0.5391 | model |
 | 2026-11-29 | SE4 | 0.2889 | 0.5543 | model |
-| 2026-11-28 | SE1 | 0.1748 | 0.7182 | model |
-| 2026-11-28 | SE2 | 0.1955 | 0.7728 | model |
-| 2026-11-28 | SE3 | 0.6264 | 1.3635 | model |
-| 2026-11-28 | SE4 | 0.7129 | 1.4469 | model |
